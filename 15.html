@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+        p{
+            visibility: hidden;
+            margin: 0px;
+            color: red
+        }
+    </style>
+</head>
+<body>
+    parol: <input id="inp" type="text" oninput="tekshir()">
+    <p id="iltim">10 belgidan koproq yozing</p>
+    <script>
+      function tekshir(){
+        let inputTegi = document.getElementById('inp')
+        
+        if (inputTegi.value < 10) {
+            inputTegi.style.border = "3px solid red"
+            document.getElementById('iltim').style.visibility = "visible"
+        }
+        else {
+            inputTegi.style.border = "3px solid green"
+            document.getElementById('iltim').style.visibility = "hidden"
+        }
+      }
+    </script>
+    
+</body>
+</html>
